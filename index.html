@@ -35,10 +35,9 @@ footer{background:#0b1530;color:#e8eaf0;padding:28px 22px;text-align:center;font
 .management-message-copy{width:100%;min-width:0}
 .management-message-copy p{max-width:none;overflow-wrap:anywhere;line-height:1.75}
 .management-message-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;width:100%;min-width:0;align-items:center}
-.management-message-photos img{display:block;width:100%;height:260px;min-width:0;object-fit:cover;object-position:center;border-radius:12px;border:1px solid #eee5d3}
-.management-message-photos img:first-child{object-fit:contain;background:#fafafa}
-@media(max-width:700px){.management-message-card{gap:16px}.management-message-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.management-message-photos img{height:210px}}
-@media(max-width:420px){.management-message-photos{grid-template-columns:1fr}.management-message-photos img{height:240px}}
+.management-message-photos img{display:block;width:100%;height:300px;min-width:0;object-fit:contain;object-position:center center;background:#fafafa;border-radius:12px;border:1px solid #eee5d3}
+@media(max-width:700px){.management-message-card{gap:16px}.management-message-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.management-message-photos img{height:260px}}
+@media(max-width:420px){.management-message-photos{grid-template-columns:1fr}.management-message-photos img{height:auto;max-height:420px}}
 
 .headmaster-message-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,30%);gap:28px;align-items:center}
 .headmaster-message-copy{min-width:0}
